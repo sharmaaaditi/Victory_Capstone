@@ -1,0 +1,72 @@
+.game{ img { max-width: 100%; height: auto; }}
+.game_1{
+    background-color: #0d0d0d;
+    
+}
+p{
+    font-size: 20px;
+   color:#e6cb00;
+
+}
+.home-feature img{
+    width:50%;
+    height:fit-content;}
+.home-feature h1{
+        text-align: center;
+        color: #b4b4b4f4;
+        
+        font: size 50%; ;
+
+    }
+
+.game-feature img{width:auto;
+    height:auto;
+    
+}
+.home-feature img{width: 50%;
+    height: fit-content;
+
+}
+.home-1feature img{ width:70%;
+    height:auto;
+
+}
+.home_text{
+    color: aliceblue;
+}
+.home2_text{
+    color:aliceblue;
+}
+.home-feature{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 250px;
+    color: #000;
+    padding: 10%;
+    font-size: medium;
+    
+}
+
+.home1-feature{ color: #000;
+    text-align: center;
+    padding: 10px;
+
+
+}
+.zoom {
+    transition: 0.3s ease;
+}
+
+.zoom:hover {
+    transform: scale(1.1);
+}
+
+.footer {
+    text-align: center;
+    padding: 25px;
+    background: #0b0a0a;
+    margin-top: 60px;
+    color: #777;
+}
+
+ 

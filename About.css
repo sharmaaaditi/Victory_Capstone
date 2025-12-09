@@ -1,0 +1,52 @@
+body{
+        background-color: rgb(1, 0, 0);
+        color: rgb(207, 225, 154);
+    }
+h1{padding: 20px;
+        text-align: center;
+        
+    }
+p{
+        text-align:center
+        
+        color:blanchedalmond;
+        
+        
+
+    }
+.about-feature h2{ 
+    text-align: center ;
+    text-transform: uppercase;
+    
+}
+.footer {
+    text-align: center;
+    padding: 25px;
+    background: #000;
+    margin-top: 60px;
+    color: #777;
+}
+.text{
+    color:#e6cb00;
+    font-size:40px;
+    font-weight:bold;
+    text-shadow: 
+    0 0 10px #d8dbdc,
+    0 0 20px #655b5b,
+    0 0 30px #9ee7ef;}
+.text_h1{
+font-size: 40px;
+font-weight: bold;
+color:#e6cb00;
+
+}
+p{
+    font-size:25px;
+}
+
+
+
+
+
+
+
