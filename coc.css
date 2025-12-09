@@ -2,7 +2,7 @@
 body {
     margin: 0;
     font-family: 'Arial', sans-serif;
-    background: #0d0d0d;
+    background: #040404;
     color: #fff;
 }
 
@@ -14,7 +14,7 @@ a {
 
 }
 
-/* HEADER */
+
 .header {
     display: flex;
     justify-content: space-between;
@@ -41,7 +41,7 @@ a {
 }
 
 
-/* HERO SECTION */
+
 .hero {
     position: relative;
     height: 500px;
@@ -107,7 +107,7 @@ a {
 
 
 
-/* FEATURES */
+
 .features {
     padding: 70px 60px;
     background: #111;
@@ -167,7 +167,7 @@ a {
 }
 
 
-/* FOOTER */
+
 .footer {
     text-align: center;
     padding: 25px;
@@ -177,7 +177,7 @@ a {
 }
 
 
-/* RESPONSIVE */
+
 @media (max-width: 900px) {
     .hero-content {
         flex-direction: column;
